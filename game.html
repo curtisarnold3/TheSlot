@@ -17,15 +17,15 @@
   window.slotFail=function(){
     if(started) return;
     document.body.innerHTML='<div role="alert" style="position:fixed;inset:0;display:flex;'
-      +'align-items:center;justify-content:center;padding:24px;background:#060a14;color:#e8eefb;'
+      +'align-items:center;justify-content:center;padding:24px;background:#0a0d14;color:#e7ecf5;'
       +'font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">'
       +'<div style="max-width:420px;text-align:center">'
       +'<h1 style="font-size:22px;font-weight:600;margin:0 0 12px">Something didn’t load</h1>'
-      +'<p style="font-size:16px;line-height:1.5;color:#93a1bd;margin:0 0 20px">The site couldn’t '
+      +'<p style="font-size:16px;line-height:1.5;color:#93a0b6;margin:0 0 20px">The site couldn’t '
       +'fetch part of itself. This is usually temporary.</p>'
       +'<button onclick="location.reload()" style="font:600 16px system-ui;min-height:44px;padding:12px 24px;'
-      +'border-radius:12px;border:0;background:linear-gradient(90deg,#38d6f5,#a78bfa);color:#06101e;cursor:pointer">Try again</button>'
-      +'<p style="font-size:13px;line-height:1.5;color:#5f6d89;margin:20px 0 0">If it keeps happening, an ad '
+      +'border-radius:12px;border:0;background:linear-gradient(90deg,#22d3ee,#8b5cf6);color:#06101e;cursor:pointer">Try again</button>'
+      +'<p style="font-size:13px;line-height:1.5;color:#7d8aa1;margin:20px 0 0">If it keeps happening, an ad '
       +'blocker or privacy extension may be blocking a file.</p>'
       +'</div></div>';
   };
@@ -158,7 +158,7 @@
   .g-panel .why{font-size:15px;color:var(--tx-dim);line-height:1.55;margin:0 0 16px;max-width:60ch}
   .g-panel .why.dbl{color:var(--teal);font-weight:600}
   .g-panel .act{display:flex;flex-wrap:wrap;gap:10px}
-  .g-panel .cbtn.got{background:var(--teal);color:#04201c}
+  .g-panel .cbtn.got{background:var(--teal);color:#022c22}
 
   @media (prefers-reduced-motion: reduce){
     #wheel-rot{transition:none}
@@ -212,8 +212,8 @@
 
 const WHEEL_FAMS = [
   {fam:"push",     label:"Pushes",   c:"#fb923c"},
-  {fam:"pass",     label:"Passes",   c:"#38d6f5"},
-  {fam:"whip",     label:"Whips",    c:"#a78bfa"},
+  {fam:"pass",     label:"Passes",   c:"#22d3ee"},
+  {fam:"whip",     label:"Whips",    c:"#8b5cf6"},
   {fam:"turn",     label:"Turns",    c:"#f2c14e"},
   {fam:"footwork", label:"Footwork", c:"#ff7a90"}
 ];
@@ -241,28 +241,28 @@ function buildShell(){
   <svg viewBox="0 0 300 300" role="img" aria-label="Prize wheel of move families">
     <defs>
       <radialGradient id="ground" cx="50%" cy="42%" r="70%">
-        <stop offset="0%" stop-color="#0f182c"/><stop offset="100%" stop-color="#0b1222"/>
+        <stop offset="0%" stop-color="#141b27"/><stop offset="100%" stop-color="#10161f"/>
       </radialGradient>
       <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="#38d6f5"/><stop offset="45%" stop-color="#7fb0f8"/>
-        <stop offset="100%" stop-color="#a78bfa"/>
+        <stop offset="0%" stop-color="#22d3ee"/><stop offset="45%" stop-color="#7fb0f8"/>
+        <stop offset="100%" stop-color="#8b5cf6"/>
       </linearGradient>
       <radialGradient id="bulb" cx="40%" cy="35%" r="70%">
-        <stop offset="0%" stop-color="#e8eefb"/><stop offset="100%" stop-color="#e8eefb"/>
+        <stop offset="0%" stop-color="#e7ecf5"/><stop offset="100%" stop-color="#e7ecf5"/>
       </radialGradient>
       <radialGradient id="hub" cx="42%" cy="38%" r="70%">
-        <stop offset="0%" stop-color="#0b1222"/><stop offset="100%" stop-color="#060a14"/>
+        <stop offset="0%" stop-color="#10161f"/><stop offset="100%" stop-color="#0a0d14"/>
       </radialGradient>
     </defs>
     <circle cx="150" cy="150" r="150" fill="url(#ground)"/>
-    <circle cx="150" cy="150" r="146" fill="none" stroke="#2a3a5a" stroke-width="1.5"/>
+    <circle cx="150" cy="150" r="146" fill="none" stroke="#2e343f" stroke-width="1.5"/>
     ${bulbs}
     <g id="wheel-rot" style="transform:rotate(0deg)"></g>
     <circle cx="150" cy="150" r="37" fill="url(#brass)"/>
     <circle cx="150" cy="150" r="35" fill="url(#hub)"/>
-    <text x="150" y="146" text-anchor="middle" font-family="var(--sans)" font-size="14" font-weight="700" letter-spacing=".04em" fill="#e8eefb">SPIN</text>
-    <text x="150" y="162" text-anchor="middle" font-family="var(--mono)" font-size="8" letter-spacing=".18em" fill="#93a1bd">THE WHEEL</text>
-    <path d="M150 6 L140 30 L160 30 Z" fill="#e8eefb" stroke="#060a14" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="150" y="146" text-anchor="middle" font-family="var(--sans)" font-size="14" font-weight="700" letter-spacing=".04em" fill="#e7ecf5">SPIN</text>
+    <text x="150" y="162" text-anchor="middle" font-family="var(--mono)" font-size="8" letter-spacing=".18em" fill="#93a0b6">THE WHEEL</text>
+    <path d="M150 6 L140 30 L160 30 Z" fill="#e7ecf5" stroke="#0a0d14" stroke-width="1.5" stroke-linejoin="round"/>
   </svg>`;
 }
 
@@ -280,7 +280,7 @@ function paintWedges(){
     const a=i*step, b=(i+1)*step, mid=a+step/2;
     const [x1,y1]=pt(138,a), [x2,y2]=pt(138,b);
     const fill = (i%2===0) ? w.c : darken(w.c,0.66);
-    wedges += `<path d="M150 150 L${x1.toFixed(2)} ${y1.toFixed(2)} A138 138 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z" fill="${fill}" stroke="#060a14" stroke-width="1.5"/>`;
+    wedges += `<path d="M150 150 L${x1.toFixed(2)} ${y1.toFixed(2)} A138 138 0 0 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z" fill="${fill}" stroke="#0a0d14" stroke-width="1.5"/>`;
     const [lx,ly]=pt(96,mid);
     labels += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" transform="rotate(${mid.toFixed(1)} ${lx.toFixed(1)} ${ly.toFixed(1)})" text-anchor="middle" dominant-baseline="middle" font-family="var(--mono)" font-size="10" font-weight="700" fill="#06101e" letter-spacing=".04em">${w.label}</text>`;
   });
@@ -613,8 +613,8 @@ function drawAction(cmd,i){
 function showProgressNotice(){
   var bar=document.createElement("div");
   bar.setAttribute("role","status");
-  bar.style.cssText="position:sticky;top:0;z-index:100;background:#0f182c;color:#e8eefb;border-bottom:1px solid #2a3a5a;padding:10px 14px;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;text-align:center";
-  bar.innerHTML='<span>We couldn’t read your saved progress. A backup is stored in case you need it.</span><button aria-label="Dismiss" style="background:transparent;border:1px solid #2a3a5a;color:#e8eefb;border-radius:6px;min-width:32px;min-height:32px;cursor:pointer;font-size:16px">×</button>';
+  bar.style.cssText="position:sticky;top:0;z-index:100;background:#141b27;color:#e7ecf5;border-bottom:1px solid #2e343f;padding:10px 14px;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;text-align:center";
+  bar.innerHTML='<span>We couldn’t read your saved progress. A backup is stored in case you need it.</span><button aria-label="Dismiss" style="background:transparent;border:1px solid #2e343f;color:#e7ecf5;border-radius:6px;min-width:32px;min-height:32px;cursor:pointer;font-size:16px">×</button>';
   bar.querySelector("button").addEventListener("click",function(){ bar.remove(); });
   document.body.insertBefore(bar, document.body.firstChild);
 }

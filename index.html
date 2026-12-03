@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Slot — a free path through West Coast Swing</title>
 <meta name="description" content="A free, scroll-down map of West Coast Swing from beginner to novice. Every move branches off the basics — track what you've learned, see your repertoire, and drill the beginner practice plan.">
-<meta name="theme-color" content="#060a14">
+<meta name="theme-color" content="#0a0d14">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Slot — a free path through West Coast Swing">
 <meta property="og:description" content="Every West Coast Swing move branches off one of the basics. Track what you've learned, see your repertoire, and drill the practice plan — a friendly place to start learning to dance.">
@@ -21,15 +21,15 @@
   window.slotFail=function(){
     if(started) return;
     document.body.innerHTML='<div role="alert" style="position:fixed;inset:0;display:flex;'
-      +'align-items:center;justify-content:center;padding:24px;background:#060a14;color:#e8eefb;'
+      +'align-items:center;justify-content:center;padding:24px;background:#0a0d14;color:#e7ecf5;'
       +'font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">'
       +'<div style="max-width:420px;text-align:center">'
       +'<h1 style="font-size:22px;font-weight:600;margin:0 0 12px">Something didn’t load</h1>'
-      +'<p style="font-size:16px;line-height:1.5;color:#93a1bd;margin:0 0 20px">The site couldn’t '
+      +'<p style="font-size:16px;line-height:1.5;color:#93a0b6;margin:0 0 20px">The site couldn’t '
       +'fetch part of itself. This is usually temporary.</p>'
       +'<button onclick="location.reload()" style="font:600 16px system-ui;min-height:44px;padding:12px 24px;'
-      +'border-radius:12px;border:0;background:linear-gradient(90deg,#38d6f5,#a78bfa);color:#06101e;cursor:pointer">Try again</button>'
-      +'<p style="font-size:13px;line-height:1.5;color:#5f6d89;margin:20px 0 0">If it keeps happening, an ad '
+      +'border-radius:12px;border:0;background:linear-gradient(90deg,#22d3ee,#8b5cf6);color:#06101e;cursor:pointer">Try again</button>'
+      +'<p style="font-size:13px;line-height:1.5;color:#7d8aa1;margin:20px 0 0">If it keeps happening, an ad '
       +'blocker or privacy extension may be blocking a file.</p>'
       +'</div></div>';
   };
@@ -66,7 +66,7 @@
 
   /* sticky top bar: brand + tabs (always) + search (always) + controls (Moves only).
      One sticky element, not three stacked ones. */
-  .topbar{position:sticky;top:0;z-index:40;background:rgba(6,10,20,.92);
+  .topbar{position:sticky;top:0;z-index:40;background:rgba(10,13,20,.92);
     backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
     border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .topbar .wrap{padding-top:10px;padding-bottom:10px}
@@ -109,7 +109,7 @@
   .chip:hover{color:var(--tx);border-color:var(--line2)}
   .chip.on{background:var(--panel2);color:var(--tx);border-color:var(--line2)}
   .toggle{color:var(--teal);border:1px solid color-mix(in srgb,var(--teal) 40%,transparent)}
-  .toggle.on{background:var(--teal);border-color:var(--teal);color:#04201c;font-weight:600}
+  .toggle.on{background:var(--teal);border-color:var(--teal);color:#022c22;font-weight:600}
   .reset{color:var(--dim);border:1px solid var(--line)}
   .reset:hover{color:var(--tx);border-color:var(--line2)}
 
@@ -360,15 +360,15 @@
         <span><span class="d" style="background:#6b7a9c"></span>basic / root</span>
         <span><span class="d" style="background:#f2c14e"></span>↻ add a turn</span>
         <span><span class="d" style="background:#ff7a90"></span>↺ reverse it</span>
-        <span><span class="d" style="background:#a78bfa"></span>⇄ hand change</span>
-        <span><span class="d" style="background:#38d6f5"></span>⤵ new entry</span>
+        <span><span class="d" style="background:#8b5cf6"></span>⇄ hand change</span>
+        <span><span class="d" style="background:#22d3ee"></span>⤵ new entry</span>
         <span><span class="d" style="background:#fb923c"></span>⤴ new exit</span>
       </div>
       <div class="treekey"><span class="kl">what you've marked</span>
-        <span><span class="d" style="background:#0c2a2e;border:1px solid #2dd4bf"></span>move you own</span>
-        <span><span class="d" style="background:#0f182c;border:1px solid #fbbf24"></span>still learning</span>
-        <span><span class="d" style="background:#2dd4bf"></span>rung reached</span>
-        <span><span class="d" style="background:#2a3a5a"></span>not yet</span>
+        <span><span class="d" style="background:#0c2a22;border:1px solid #34d399"></span>move you own</span>
+        <span><span class="d" style="background:#141b27;border:1px solid #fbbf24"></span>still learning</span>
+        <span><span class="d" style="background:#34d399"></span>rung reached</span>
+        <span><span class="d" style="background:#2e343f"></span>not yet</span>
         <span><span class="d" style="background:#6b7a9c"></span>bonus rung</span>
       </div>
       <div class="treewrap"><div id="tree2"></div></div>
@@ -946,8 +946,8 @@ function layoutTree(forest,opts){
 // Lever -> [accent colour, glyph]. Footwork moves carry no lever and get no glyph:
 // footwork branches on rhythm, not on a pattern lever, so inventing one would
 // overwrite a deliberate teaching decision. Roots use the plain brass accent.
-const LEVER_ART={"hand change":["#a78bfa","⇄"],"add a turn":["#f2c14e","↻"],
-  "reverse it":["#ff7a90","↺"],"new entry":["#38d6f5","⤵"],"new exit":["#fb923c","⤴"]};
+const LEVER_ART={"hand change":["#8b5cf6","⇄"],"add a turn":["#f2c14e","↻"],
+  "reverse it":["#ff7a90","↺"],"new entry":["#22d3ee","⤵"],"new exit":["#fb923c","⤴"]};
 const ROOT_ACCENT="#6b7a9c";
 
 // Splits a label at the space nearest its middle, matching the static file
@@ -962,17 +962,17 @@ function treeLabel(name,w){
 }
 
 // Rung accent colours. Green is reserved for reached — an unearned foundation
-// must not photograph as owned. Unreached reuses the #2a3a5a the difficulty pips
+// must not photograph as owned. Unreached reuses the #2e343f the difficulty pips
 // already use for "unfilled"; an unreached bonus keeps the brass root accent.
-const RUNG_REACHED="#2dd4bf", RUNG_BONUS="#6b7a9c", RUNG_UNREACHED="#2a3a5a";
+const RUNG_REACHED="#34d399", RUNG_BONUS="#6b7a9c", RUNG_UNREACHED="#2e343f";
 
 // Status rides the box, not the left accent bar — the bar is the lever, which is the
 // whole point of the tree. Same fill and stroke the move cards already use, so the tree
 // reads without a second vocabulary to learn.
 const MOVE_ART={
-  got:     {fill:"#0c2a2e",stroke:"#2dd4bf",sw:1.5},
-  learning:{fill:"#0f182c",stroke:"#fbbf24",sw:1.5},
-  none:    {fill:"#0f182c",stroke:"#2a3a5a",sw:1}
+  got:     {fill:"#0c2a22",stroke:"#34d399",sw:1.5},
+  learning:{fill:"#141b27",stroke:"#fbbf24",sw:1.5},
+  none:    {fill:"#141b27",stroke:"#2e343f",sw:1}
 };
 
 // Ladder rungs as tree nodes — numbered first, bonus last. Shaped like move
@@ -1035,13 +1035,13 @@ function drawTree(){
     const fname=(MOVES.find(m=>m.id===r.fid)||{}).name||r.fid;
     const aria=`${fname} ${r.bonus?"bonus":"level "+r.lvl}, ${r.label}, ${hit?"reached":"not reached"}`;
     let s=`<g data-fid="${esc(r.fid)}" data-lvl="${r.lvl}" role="button" tabindex="0" aria-label="${esc(aria)}">`
-      +`<rect class="rbox" x="${n.x}" y="${n.y}" rx="${G.RX}" width="${n.w}" height="${n.h}" fill="#0f182c" stroke="#2a3a5a" stroke-width="1"/>`
+      +`<rect class="rbox" x="${n.x}" y="${n.y}" rx="${G.RX}" width="${n.w}" height="${n.h}" fill="#141b27" stroke="#2e343f" stroke-width="1"/>`
       +`<rect x="${n.x}" y="${n.y}" rx="${G.RX}" width="6" height="${n.h}" fill="${c}"/>`;
     if(lines.length===1){
-      s+=`<text x="${n.x+13}" y="${n.y+18.5}" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e8eefb">${esc(lines[0])}</text>`;
+      s+=`<text x="${n.x+13}" y="${n.y+18.5}" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e7ecf5">${esc(lines[0])}</text>`;
     }else{
-      s+=`<text x="${n.x+13}" y="${n.y+11}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e8eefb">${esc(lines[0])}</text>`
-        +`<text x="${n.x+13}" y="${n.y+23}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e8eefb">${esc(lines[1])}</text>`;
+      s+=`<text x="${n.x+13}" y="${n.y+11}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e7ecf5">${esc(lines[0])}</text>`
+        +`<text x="${n.x+13}" y="${n.y+23}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e7ecf5">${esc(lines[1])}</text>`;
     }
     // The Anchor's L5 winks at the footwork family. No other rung gets a glyph —
     // rungs are progression steps, not levers.
@@ -1058,10 +1058,10 @@ function drawTree(){
     let s=`<rect x="${n.x}" y="${n.y}" rx="${G.RX}" width="${n.w}" height="${n.h}" fill="${st.fill}" stroke="${st.stroke}" stroke-width="${st.sw}"/>`
       +`<rect x="${n.x}" y="${n.y}" rx="${G.RX}" width="6" height="${n.h}" fill="${c}"/>`;
     if(lines.length===1){
-      s+=`<text x="${n.x+13}" y="${n.y+18.5}" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e8eefb">${esc(lines[0])}</text>`;
+      s+=`<text x="${n.x+13}" y="${n.y+18.5}" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e7ecf5">${esc(lines[0])}</text>`;
     }else{
-      s+=`<text x="${n.x+13}" y="${n.y+11}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e8eefb">${esc(lines[0])}</text>`
-        +`<text x="${n.x+13}" y="${n.y+23}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e8eefb">${esc(lines[1])}</text>`;
+      s+=`<text x="${n.x+13}" y="${n.y+11}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e7ecf5">${esc(lines[0])}</text>`
+        +`<text x="${n.x+13}" y="${n.y+23}" font-family="Inter,system-ui,sans-serif" font-size="10.5" fill="#e7ecf5">${esc(lines[1])}</text>`;
     }
     if(art) s+=`<text x="${n.x+n.w-9}" y="${n.y+19}" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" fill="${c}">${art[1]}</text>`;
     return s+n.children.map(drawNode).join("");
@@ -1084,7 +1084,7 @@ function drawTree(){
 
   host.innerHTML=`<svg viewBox="0 0 ${forest.geo.SVG_W} ${forest.totalHeight}" xmlns="http://www.w3.org/2000/svg" class="tree tree-dyn" role="img" aria-label="West Coast Swing move family tree, generated from the move list">`
     +forest.map(f=>
-      `<text x="24" y="${f.headY}" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="-.3" fill="#e8eefb">${esc(f.name)}</text>`
+      `<text x="24" y="${f.headY}" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="-.3" fill="#e7ecf5">${esc(f.name)}</text>`
       +f.roots.map(drawLinks).join("")+f.roots.map(drawNode).join("")
     ).join("")
     +`</svg>`;
@@ -1225,8 +1225,8 @@ window.addEventListener("resize",()=>{
 function showProgressNotice(){
   var bar=document.createElement("div");
   bar.setAttribute("role","status");
-  bar.style.cssText="position:sticky;top:0;z-index:100;background:#0f182c;color:#e8eefb;border-bottom:1px solid #2a3a5a;padding:10px 14px;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;text-align:center";
-  bar.innerHTML='<span>We couldn’t read your saved progress. A backup is stored in case you need it.</span><button aria-label="Dismiss" style="background:transparent;border:1px solid #2a3a5a;color:#e8eefb;border-radius:6px;min-width:32px;min-height:32px;cursor:pointer;font-size:16px">×</button>';
+  bar.style.cssText="position:sticky;top:0;z-index:100;background:#141b27;color:#e7ecf5;border-bottom:1px solid #2e343f;padding:10px 14px;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;text-align:center";
+  bar.innerHTML='<span>We couldn’t read your saved progress. A backup is stored in case you need it.</span><button aria-label="Dismiss" style="background:transparent;border:1px solid #2e343f;color:#e7ecf5;border-radius:6px;min-width:32px;min-height:32px;cursor:pointer;font-size:16px">×</button>';
   bar.querySelector("button").addEventListener("click",function(){ bar.remove(); });
   document.body.insertBefore(bar, document.body.firstChild);
 }

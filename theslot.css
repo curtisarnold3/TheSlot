@@ -8,19 +8,19 @@
 
 :root{
   /* surfaces */
-  --bg:#060a14; --panel:#0b1222; --panel2:#0f182c;
-  --line:#1c2840; --line2:#2a3a5a;
+  --bg:#0a0d14; --panel:#10161f; --panel2:#141b27;
+  --line:rgba(148,163,184,.14); --line2:rgba(148,163,184,.26);
   /* text */
-  --tx:#e8eefb; --tx-dim:#93a1bd; --dim:#5f6d89;
+  --tx:#e7ecf5; --tx-dim:#93a0b6; --dim:#7d8aa1;
   /* accents */
-  --cyan:#38d6f5; --violet:#a78bfa; --teal:#2dd4bf; --amber:#fbbf24;
+  --cyan:#22d3ee; --violet:#8b5cf6; --teal:#34d399; --amber:#fbbf24;
   --grad:linear-gradient(90deg,var(--cyan),var(--violet));
   --on-accent:#06101e;
   /* status */
-  --got:#2dd4bf; --learning:#fbbf24;
+  --got:#34d399; --learning:#fbbf24;
   /* the five levers — one hue each, tuned for the dark ground */
-  --lv-hand:#a78bfa; --lv-turn:#f2c14e; --lv-rev:#ff7a90;
-  --lv-entry:#38d6f5; --lv-exit:#fb923c;
+  --lv-hand:#8b5cf6; --lv-turn:#f2c14e; --lv-rev:#ff7a90;
+  --lv-entry:#22d3ee; --lv-exit:#fb923c;
   /* type */
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
